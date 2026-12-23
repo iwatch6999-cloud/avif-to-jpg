@@ -2,6 +2,9 @@
 
 A Windows batch converter for **AVIF, PNG, and JPEG XL** watch photos. It saves each shot as a **1200 × 1500 px JPG**. Processing stays on your computer, and the source files stay intact.
 
+<img width="902" height="744" alt="image" src="https://github.com/user-attachments/assets/e87e0a05-02b4-42dd-a858-64cd381bb32b" />
+
+
 ## Keep the buckle or fill the frame?
 
 A straight-on dial shot and a full-length strap photo rarely need the same crop. Run them in separate batches to give each one the framing it needs.
